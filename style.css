@@ -1,0 +1,666 @@
+html,
+body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+}
+
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #f5f6f8;
+}
+
+#scrollTopBtn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+
+    width: 50px;
+    height: 50px;
+
+    background: #e91e63;
+    color: white;
+    border: none;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 22px;
+    line-height: 1;
+    /* важно */
+    text-align: center;
+
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    z-index: 9999;
+}
+
+#scrollTopBtn:hover {
+    background-color: #c2185b;
+}
+
+
+.section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 32px;
+    margin-bottom: 50px;
+    font-weight: 700;
+    color: #1d1d1f;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #ffffff;
+    width: 260px;
+    padding: 35px 25px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.icon {
+    font-size: 40px;
+    color: #ff2d6f;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    font-weight: 600;
+    color: #1d1d1f;
+}
+
+.card p {
+    font-size: 15px;
+    color: #6e6e73;
+    line-height: 1.5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f4f6;
+}
+
+.pets {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+h1 {
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #6b7280;
+    margin-bottom: 30px;
+}
+
+.filters {
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.filter {
+    padding: 10px 22px;
+    border-radius: 25px;
+    border: none;
+    margin: 5px;
+    cursor: pointer;
+    background: #8e929a;
+    transition: 0.3s;
+}
+
+.filter.active {
+    background: #d31b40;
+    color: rgb(0, 0, 0);
+}
+
+.cards {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    width: 330px;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card-img {
+    position: relative;
+    height: 240px;
+}
+
+.card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.heart {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 38px;
+    height: 38px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.heart.active {
+    color: #ff1744;
+}
+
+.card-body {
+    padding: 20px;
+    text-align: left;
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.badge {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.badge.dog {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.badge.cat {
+    background: #f3e8ff;
+    color: #9333ea;
+}
+
+.age {
+    margin: 10px 0;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.desc {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #ff1744;
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #b51c43;
+}
+
+/* ===== HERO секция ===== */
+
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 60px;
+    background: linear-gradient(90deg, #ff1f63, #ff3c8c);
+    color: white;
+    flex-wrap: wrap;
+
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 15px 35px;
+    border: 2px solid white;
+    border-radius: 30px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: white;
+    color: #d31b40;
+}
+
+.hero-image img {
+    width: 450px;
+    border-radius: 20px;
+}
+
+/* Адаптивность */
+@media (max-width: 900px) {
+    .hero-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-image img {
+        width: 100%;
+        margin-top: 40px;
+    }
+}
+
+.form-container {
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+}
+
+.form-title {
+    margin-bottom: 25px;
+}
+
+
+.content,
+.animal-list,
+.form-section {
+    flex: 1;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+/* Шапка */
+header {
+    background: #ffffff;
+    color: rgb(215, 72, 120);
+    padding: 20px;
+    text-align: center;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+    position: sticky;
+    top: 0;
+    background-color: white;
+    z-index: 1000;
+
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: rgb(215, 72, 120);
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Контент */
+.content {
+    padding: 40px;
+    text-align: center;
+}
+
+/* Карточки животных */
+.animal-list {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.animal-card {
+    background: white;
+    width: 250px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.animal-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+
+
+
+/* Форма */
+.form-section {
+    padding: 40px;
+    display: flex;
+    justify-content: left;
+    margin-left: 30px;
+}
+
+form {
+    background: white;
+
+    padding: 25px;
+    border-radius: 10px;
+    width: 400px;
+  
+    margin-right: 100px;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+}
+
+.gmap {
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+    border-radius: 10px 10px;
+
+}
+
+form label {
+    display: block;
+    margin-top: 15px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px;
+    width: 100%;
+    background: #df499e;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #e3267b;
+}
+
+/* ===== Секция шагов ===== */
+
+.adoption-steps {
+    padding: 70px 20px;
+    text-align: center;
+    background: #f3f3f3;
+}
+
+.adoption-steps h2 {
+    font-size: 36px;
+    margin-bottom: 50px;
+}
+
+.steps-container {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.step {
+    max-width: 300px;
+}
+
+.circle {
+    width: 80px;
+    height: 80px;
+    background: #f8cdd3;
+    color: #e6003e;
+    font-size: 28px;
+    font-weight: bold;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+}
+
+.step h3 {
+    margin-bottom: 15px;
+}
+
+/* ===== Красная секция ===== */
+
+.cta-section {
+    background: #e6003e;
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.cta-section h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.cta-section p {
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.cta-button {
+    background: white;
+    color: #e6003e;
+    padding: 15px 35px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.cta-button:hover {
+    background: #ffd6df;
+}
+
+/* .reviews {
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+    background-color: #f5f5f5;
+} */
+
+
+
+.reviews {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+
+
+.review-card {
+    width: 320px;
+    background-color: #ffffff;
+    padding: 30px 20px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.review-card:hover {
+    transform: translateY(-8px);
+}
+
+.review-avatar {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.review-name {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+.review-text {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Подвал */
+footer {
+    background: #2117267c;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+
+}
+
+/* ============================= */
+/* 📱 АДАПТИВ ДЛЯ ТЕЛЕФОНА */
+/* ============================= */
+
+@media (max-width: 768px) {
+    .form-title {
+        font-size: 20px;
+        padding: 0 10px;
+    }
+
+
+    /* Шапка */
+    header {
+        padding: 20px 10px;
+        position: sticky;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 15px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    /* Контент */
+    .content {
+        padding: 20px;
+        text-align: center;
+    }
+
+    /* Карточки животных */
+    .animal-list {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .animal-card {
+        width: 90%;
+    }
+
+    /* Форма */
+    main {
+        padding: 20px;
+    }
+
+    .form-box {
+        width: 100%;
+        padding: 25px;
+    }
+
+    form input,
+    form textarea {
+        font-size: 16px;
+        /* чтобы не зумилось на iPhone */
+    }
+
+    button {
+        font-size: 16px;
+    }
+}
